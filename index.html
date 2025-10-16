@@ -1,0 +1,311 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free Fire - Portal con Registro y Jueguitos</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: radial-gradient(circle at top, #111 0%, #000 100%);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff8800, #ff2b2b);
+      color: black;
+      padding: 25px 10px;
+      text-shadow: 1px 1px 3px #000;
+      border-bottom: 3px solid #ff8800;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 1.1em;
+    }
+
+    main {
+      padding: 30px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    /* --- INFORMACIÓN --- */
+    .info {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 0 15px rgba(255, 136, 0, 0.3);
+    }
+
+    .info h2 {
+      color: #ff8800;
+      font-size: 1.8em;
+    }
+
+    .info p {
+      font-size: 1.05em;
+      line-height: 1.6;
+      text-align: justify;
+      margin: 10px 0;
+    }
+
+    .imagenes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 15px;
+      gap: 10px;
+    }
+<img src="C:\Users\bel-s208-lt-006.UMD\Desktop\ff.jpg" alt="Personaje de Free Fire" width="200">
+
+      border-radius: 10px;
+      border: 2px solid #ff8800;
+      transition: 0.3s;
+    }
+
+    .imagenes img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 10px #ff8800;
+    }
+
+    /* --- BOTÓN DE JUEGUITOS --- */
+    #btnJueguitos {
+      margin-top: 40px;
+      background-color: #ff8800;
+      color: black;
+      font-weight: bold;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    #btnJueguitos:hover {
+      background-color: white;
+      color: black;
+    }
+
+    /* --- FORMULARIO --- */
+    #formulario {
+      display: none;
+      background-color: #000;
+      border: 2px solid cyan;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px cyan;
+      margin: 30px auto;
+      width: 90%;
+      max-width: 400px;
+    }
+
+    #formulario h2 {
+      color: cyan;
+      margin-bottom: 15px;
+    }
+
+    input {
+      display: block;
+      margin: 10px auto;
+      padding: 10px;
+      width: 85%;
+      border-radius: 6px;
+      border: none;
+      font-size: 15px;
+    }
+
+    button {
+      background-color: #ff8800;
+      color: black;
+      font-weight: bold;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: white;
+      color: black;
+    }
+
+    /* --- JUEGOS --- */
+    #juegos {
+      display: none;
+      margin-top: 40px;
+    }
+
+    .contenedor-juegos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      justify-items: center;
+      margin-top: 20px;
+    }
+
+    .juego {
+      background: #111;
+      border-radius: 12px;
+      padding: 10px;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+      transition: 0.3s;
+    }
+
+    .juego:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 15px cyan;
+    }
+
+    iframe {
+      width: 230px;
+      height: 200px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    #volver {
+      color: yellow;
+      text-decoration: none;
+      margin-top: 15px;
+      display: inline-block;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 15px;
+      background: #111;
+      font-size: 0.9em;
+      color: #aaa;
+      border-top: 1px solid #333;
+    }
+
+    footer a {
+      color: #ff8800;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🔥 Free Fire - Portal de Información y Jueguitos 🎮</h1>
+    <p>Explora el mundo de Free Fire y desbloquea minijuegos divertidos.</p>
+  </header>
+
+  <main>
+    <!-- INFORMACIÓN -->
+    <section class="info" id="info">
+      <h2>¿Qué es Free Fire?</h2>
+      <p>
+        <b>Free Fire</b> es un videojuego de acción y supervivencia desarrollado por <b>Garena</b>.
+        En cada partida, hasta 50 jugadores son lanzados a una isla en busca de armas, recursos y estrategias
+        para sobrevivir y convertirse en el último en pie.
+      </p>
+      <p>
+        Los jugadores pueden elegir personajes con habilidades únicas como <b>Alok</b>, <b>Chrono</b>, <b>Moco</b> y <b>Kelly</b>.
+        Además, el juego ofrece modos de juego como <b>Duelo de Escuadras</b>, <b>Clásico</b> y <b>Clasificatoria</b>,
+        junto con eventos y colaboraciones especiales.
+      </p>
+      <div class="imagenes">
+        <img src="https://i.imgur.com/7h3i7Qx.jpg" alt="Free Fire 1">
+        <img src="https://i.imgur.com/M5a9jE8.jpg" alt="Free Fire 2">
+        <img src="https://i.imgur.com/yp3RJKV.jpg" alt="Free Fire 3">
+        <img src="https://i.imgur.com/6f1AVPf.jpg" alt="Free Fire 4">
+      </div>
+
+      <button id="btnJueguitos">🎮 Ir a los Jueguitos</button>
+    </section>
+
+    <!-- FORMULARIO -->
+    <div id="formulario">
+      <h2>Registro de Jugador</h2>
+      <input type="text" id="nombre" placeholder="Tu nombre">
+      <input type="email" id="correo" placeholder="Correo electrónico">
+      <input type="password" id="clave" placeholder="Contraseña">
+      <button id="btnRegistro">Registrarse</button>
+    </div>
+
+    <!-- JUEGOS -->
+    <section id="juegos">
+      <h2 id="saludo">🎮 Bienvenido, jugador</h2>
+      <div class="contenedor-juegos">
+        <div class="juego">
+          <h3>Dino Game 🦖</h3>
+          <iframe src="https://chromedino.com"></iframe>
+        </div>
+
+        <div class="juego">
+          <h3>Flappy Bird 🐦</h3>
+          <iframe src="https://flappybird.io/"></iframe>
+        </div>
+
+        <div class="juego">
+          <h3>2048 🔢</h3>
+          <iframe src="https://play2048.co/"></iframe>
+        </div>
+
+        <div class="juego">
+          <h3>Pac-Man 🍒</h3>
+          <iframe src="https://funhtml5games.com?embed=pacman"></iframe>
+        </div>
+      </div>
+      <a href="#" id="volver">⬅️ Volver</a>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Portal Free Fire | Creado por <a href="#">Tu Nombre</a>
+  </footer>
+
+  <script>
+    const btnJueguitos = document.getElementById("btnJueguitos");
+    const info = document.getElementById("info");
+    const formulario = document.getElementById("formulario");
+    const juegos = document.getElementById("juegos");
+    const btnRegistro = document.getElementById("btnRegistro");
+    const saludo = document.getElementById("saludo");
+    const volver = document.getElementById("volver");
+
+    // Mostrar formulario al hacer clic en “Jueguitos”
+    btnJueguitos.addEventListener("click", () => {
+      info.style.display = "none";
+      formulario.style.display = "block";
+    });
+
+    // Mostrar juegos al registrarse
+    btnRegistro.addEventListener("click", () => {
+      const nombre = document.getElementById("nombre").value.trim();
+      if (nombre === "") {
+        alert("Por favor, ingresa tu nombre para continuar.");
+        return;
+      }
+      formulario.style.display = "none";
+      juegos.style.display = "block";
+      saludo.textContent = `🎮 ¡Bienvenido, ${nombre}!`;
+    });
+
+    // Volver al inicio
+    volver.addEventListener("click", (e) => {
+      e.preventDefault();
+      juegos.style.display = "none";
+      info.style.display = "block";
+    });
+  </script>
+</body>
+</html>
